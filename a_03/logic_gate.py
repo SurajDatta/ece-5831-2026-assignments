@@ -12,19 +12,19 @@ class LogicGate:
 
     def print_output(self, gate):
         if gate == "AND":
-            print(f"Output of AND logic is: {self.out}, with x1 = {self.x1}, x2= {self.x2}")
+            print(f"Output of AND logic is: {self.out}, with x1 = {self.x1}, x2 = {self.x2}")
 
         elif gate == "OR":
-            print(f"Output of OR logic is: {self.out}, with x1 = {self.x1}, x2= {self.x2}")
+            print(f"Output of OR logic is: {self.out}, with x1 = {self.x1}, x2 = {self.x2}")
 
         elif gate == "NAND":
-            print(f"Output of NAND logic is: {self.out}, with x1 = {self.x1}, x2= {self.x2}")
+            print(f"Output of NAND logic is: {self.out}, with x1 = {self.x1}, x2 = {self.x2}")
 
         elif gate == "NOR":
-            print(f"Output of NOR logic is: {self.out}, with x1 = {self.x1}, x2= {self.x2}")
+            print(f"Output of NOR logic is: {self.out}, with x1 = {self.x1}, x2 = {self.x2}")
 
         elif gate == "XOR":
-            print(f"Output of XOR logic is: {self.out}, with x1 = {self.x1}, x2= {self.x2}")
+            print(f"Output of XOR logic is: {self.out}, with x1 = {self.x1}, x2 = {self.x2}")
 
     def or_gate(self, x1, x2):
         self.w1 = 0.5
